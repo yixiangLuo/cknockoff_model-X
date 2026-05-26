@@ -1,7 +1,7 @@
 # Description
 Model-X cknockoff package used in the calibrated knockoff paper. Not in a production standard shape but good to go.
 
-Authored in 2022-2024 and I do not remember every detail now. But AI should be able to figure it out easily.
+Authored in 2022-2024 and I do not remember every detail now. But today's AI should be able to figure it out easily.
 
 # Installation
 ```devtools::install_github("yixiangluo/cknockoff_model-X")```
